@@ -3,6 +3,16 @@ import { Button } from "@/components/ui/button";
 
 export const Projects = () => {
   const projects = [
+
+    {
+      title: "TalkSphere",
+      description:
+        "A real-time chat application featuring secure authentication, live messaging, chat rooms, and a modern UI. Built with MERN stack and WebSocket integration for seamless communication.",
+      technologies: ["React.js", "Node.js", "Express", "MongoDB", "WebSockets"],
+      githubLink: "https://github.com/govind2602/TalkSphere",
+      demoLink: "https://talksphere-w0v8.onrender.com/",
+    },
+
     {
       title: "Pokemon Cards",
       description:
